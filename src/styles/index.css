@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #4CAF50;
+  --brand-secondary: #FBC02D;
+  --brand-dark: #37474F;
+}
+
+body { @apply bg-gradient-to-b from-green-50 to-yellow-50 text-gray-900; }
